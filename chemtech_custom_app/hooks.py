@@ -194,6 +194,7 @@ doctype_js = {"Supplier" : "public/supplier.js",
               "Customer":"public/customer.js",
               "Price List":"public/price_list.js",
               "Payment Entry":"public/payment_entry.js",
+              "Sales Invoice":"public/sales_invoice.js",
               }
 
 doctype_list_js = {"Item": "public/item_list.js"}
